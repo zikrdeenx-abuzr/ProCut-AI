@@ -1,0 +1,10 @@
+modal
+fastapi[standard]
+python-multipart
+httpx
+faster-whisper
+pillow
+numpy
+edge-tts
+rembg
+onnxruntime-gpu
